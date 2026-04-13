@@ -1,0 +1,13 @@
+Weather API Source: https://www.weatherapi.com/
+
+Description:
+This project uses real-time weather data fetched from WeatherAPI.
+
+Features:
+
+* Live weather data integration
+* Temperature, humidity, wind analysis
+* Forecast-based prediction
+
+Note:
+API key is not shared for security reasons.
